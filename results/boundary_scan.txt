@@ -1,0 +1,5 @@
+=== Adversarial Boundary-Hypothesis Scan (S10, MT-425) ===
+B1 [PASS] beta=3 threshold resonance limit = 2 (bounded, non-L^2)
+B2 [PASS] Exchange involution R(Phi_R) = +Phi_R orthogonal to R(Psi_0) = -Psi_0
+B3 [PASS] Uniform bounds verified across boundary parameters d in {1e-6..1/9, 1/6, 2}
+B4 [PASS] Essential spectrum edge min(2, beta - 1) consistent across beta = 3 boundary

@@ -1,0 +1,10 @@
+=== SymPy Exact Symbolic Verification (S1-S9) ===
+S1 [PASS] beta=3 profile ODE residuals: 0, 0
+S2 [PASS] beta=3 decoupling V_sum = 2, V_diff = 2 - 3 sech^2(x)
+S3 [PASS] SUSY factorization residuals: 0, 0, 0
+S4 [PASS] beta=3 exact states: E0=0, E1=3/2, E_res=2
+S5 [PASS] Cooperative positivity quadratic form identity residual: 0
+S6 [PASS] Weak-coupling S'' identity residual: 0
+S7 [PASS] Weak-coupling 1/d cancellation in Q_d[H(v,-u)] residual: 0
+S8 [PASS] Angular identity -(S h')' = (4 S theta'^2 + S^2 p^2) h & q_core rewrite residual: 0
+S9 [PASS] Limiting integral I_wc = -1/5 < 0 (exact antiderivative residual 0)

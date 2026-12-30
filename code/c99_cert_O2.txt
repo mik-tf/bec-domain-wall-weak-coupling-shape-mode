@@ -1,0 +1,16 @@
+.cert_bec_wall_O0: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=0
+.cert_bec_wall_O2: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=0
+.cert_bec_wall_san: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=2
+I_wc_interval = [-0x1.9d1a462827cp-3, -0x1.961a45706bcp-3]
+beta3_max_abs_res = 0x1.fe008p-5
+weak_S_min = [0x1.5555555555555p-1, 0x1.5555555555556p-1]
+weak_c_minus = [0x1.16b28f55d72d3p-1, 0x1.16b28f55d72d6p-1]
+weak_cutoff_err_d1_100 = [0x1.47ae147ae1478p-4, 0x1.47ae147ae147ep-4]
+I_wc_dec = [-0.20171027002376718, -0.19829229592639308]
+CONTROL PASS rc=0
+SABOTAGE REJECTED PASS: mutant1_flip_iwc_coeff rc=1
+SABOTAGE REJECTED PASS: mutant2_bad_beta3_eval rc=14
+SABOTAGE REJECTED PASS: mutant3_bad_barrier_const rc=23
+SABOTAGE REJECTED PASS: mutant4_bad_cutoff_scale rc=24
+ALL 4 SABOTAGE MUTANTS REJECTED + CONTROL PASSED
+PARITY -O0 == -O2 == UBSan: BYTE-IDENTICAL PASS (sha256=51a3bc138b95a0a870ae13db1e5d529f469abad38bcd810d34f7683c7b57acbb)

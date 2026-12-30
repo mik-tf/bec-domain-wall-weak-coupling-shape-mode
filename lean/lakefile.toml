@@ -1,0 +1,5 @@
+name = "bec_domain_wall"
+defaultTargets = ["BecDomainWall"]
+
+[[lean_lib]]
+name = "BecDomainWall"

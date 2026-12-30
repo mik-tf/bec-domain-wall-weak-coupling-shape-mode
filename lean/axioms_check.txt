@@ -1,0 +1,5 @@
+'BecDomainWall.beta3_profile_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BecDomainWall.beta3_decoupling_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BecDomainWall.beta3_shape_mode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BecDomainWall.weak_coupling_quadratic_form_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BecDomainWall.weak_coupling_limit_integral_neg' depends on axioms: [propext, Classical.choice, Quot.sound]

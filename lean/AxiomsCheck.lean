@@ -1,0 +1,7 @@
+import BecDomainWall
+
+#print axioms BecDomainWall.beta3_profile_exact
+#print axioms BecDomainWall.beta3_decoupling_factorization
+#print axioms BecDomainWall.beta3_shape_mode_exact
+#print axioms BecDomainWall.weak_coupling_quadratic_form_identity
+#print axioms BecDomainWall.weak_coupling_limit_integral_neg

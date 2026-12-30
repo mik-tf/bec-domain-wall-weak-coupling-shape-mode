@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you cite this work, please use the metadata below."
+title: "1D Two-Component BEC Domain Wall: Exact beta = 3 Spectrum and Weak-Coupling Discrete Shape-Mode Existence"
+type: software
+version: "1.0"
+date-released: "2026-12-30"
+authors:
+  - family-names: "Perreault"
+    given-names: "Michaël"
+    affiliation: "Independent researcher"
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+license: "CC-BY-4.0 AND MIT"
+repository-code: "https://github.com/mik-tf/bec-domain-wall-weak-coupling-shape-mode"
+keywords:
+  - "two-component Bose-Einstein condensates"
+  - "domain wall"
+  - "coupled Gross-Pitaevskii equations"
+  - "discrete shape mode"
+  - "weak-coupling asymptotics"
+  - "Lean 4 formalization"

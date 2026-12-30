@@ -1,0 +1,15 @@
+=== lake env leanchecker BecDomainWall (exit 0) ===
+
+=== lake env lean AxiomsCheck.lean ===
+'BecDomainWall.beta3_profile_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BecDomainWall.beta3_decoupling_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BecDomainWall.beta3_shape_mode_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BecDomainWall.weak_coupling_quadratic_form_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BecDomainWall.weak_coupling_limit_integral_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== sha256sum ===
+2024fe164c8787791c5e4009cd451f71cdf228c4214c65adeabc4f7f936e2582  Challenge.lean
+592d4bcc9f3bcd9e7440c67bc37ee3123d25c1bc5a2c8bf10629bc1cd91aecaf  BecDomainWall.lean
+bc3e041b4c81a54cad334d081c4988e9b521a033dd3531b3ee89592514ca07aa  BecDomainWall/Beta3.lean
+e353b327f1364a64465e51272ae0ece8678768437dc10b738257a41e2a50ec98  BecDomainWall/Field.lean
+5cbb4d49faabf9dcbca61a9ad5ba44d02d3dfbfae0ede5990cf31b99d6133335  BecDomainWall/WeakCoupling.lean

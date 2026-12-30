@@ -1,0 +1,45 @@
+=== SymPy Exact Symbolic Verification (S1-S9) ===
+S1 [PASS] beta=3 profile ODE residuals: 0, 0
+S2 [PASS] beta=3 decoupling V_sum = 2, V_diff = 2 - 3 sech^2(x)
+S3 [PASS] SUSY factorization residuals: 0, 0, 0
+S4 [PASS] beta=3 exact states: E0=0, E1=3/2, E_res=2
+S5 [PASS] Cooperative positivity quadratic form identity residual: 0
+S6 [PASS] Weak-coupling S'' identity residual: 0
+S7 [PASS] Weak-coupling 1/d cancellation in Q_d[H(v,-u)] residual: 0
+S8 [PASS] Angular identity -(S h')' = (4 S theta'^2 + S^2 p^2) h & q_core rewrite residual: 0
+S9 [PASS] Limiting integral I_wc = -1/5 < 0 (exact antiderivative residual 0)
+=== Adversarial Boundary-Hypothesis Scan (S10, MT-425) ===
+B1 [PASS] beta=3 threshold resonance limit = 2 (bounded, non-L^2)
+B2 [PASS] Exchange involution R(Phi_R) = +Phi_R orthogonal to R(Psi_0) = -Psi_0
+B3 [PASS] Uniform bounds verified across boundary parameters d in {1e-6..1/9, 1/6, 2}
+B4 [PASS] Essential spectrum edge min(2, beta - 1) consistent across beta = 3 boundary
+=== 50-Digit mpmath & Numerical BVP Cross-Check ===
+M1 [PASS] 50-digit tanh-sinh quadrature I_wc = -0.2 (|I_wc+1/5|=3.341e-52)
+M2 [PASS] 50-digit beta=3 profile & E1=3/2 residuals < 1e-47
+=== SciPy solve_bvp Discrete Shape-Mode Sweep (beta in [1.01, 10]) ===
+  beta=  1.01  E=0.009999753515  edge-E=2.464854388928e-07
+  beta=  1.02  E=0.019998055229  edge-E=1.944770885526e-06
+  beta=  1.05  E=0.049970806195  edge-E=2.919380547026e-05
+  beta=  1.10  E=0.099780758764  edge-E=2.192412355675e-04
+  beta=  1.20  E=0.198440860804  edge-E=1.559139196307e-03
+  beta=  1.50  E=0.482074357028  edge-E=1.792564297164e-02
+  beta=  2.00  E=0.903220663852  edge-E=9.677933614795e-02
+  beta=  2.50  E=1.251111666863  edge-E=2.488883331371e-01
+  beta=  3.00  E=1.500000000000  edge-E=5.000000000003e-01
+  beta=  3.50  E=1.629545264793  edge-E=3.704547352067e-01
+  beta=  4.00  E=1.682349176906  edge-E=3.176508230944e-01
+  beta=  6.00  E=1.719028571755  edge-E=2.809714282448e-01
+  beta= 10.00  E=1.708355300608  edge-E=2.916446993922e-01
+=== SciPy BVP Domain-Truncation & Mesh-Refinement Stability Check ===
+  beta= 1.05  |E(T=28)-E(T=38)|=0.000e+00 (< 1e-9)
+  beta= 2.00  |E(T=28)-E(T=38)|=5.995e-15 (< 1e-9)
+  beta= 3.00  |E(T=28)-E(T=38)|=1.621e-14 (< 1e-9)
+  beta=10.00  |E(T=34)-E(T=44)|=4.592e-12 (< 1e-9)
+=== Weak-Coupling Q_d/d Convergence Check (d -> 0+) ===
+  d=0.200  Q_core/d=-0.263988733  w(0)=0.604466867  max(m/d)=0.604466867
+  d=0.100  Q_core/d=-0.235484863  w(0)=0.666102225  max(m/d)=0.666102225
+  d=0.050  Q_core/d=-0.218577296  w(0)=0.704117046  max(m/d)=0.704117046
+  d=0.020  Q_core/d=-0.207598681  w(0)=0.730414433  max(m/d)=0.730414433
+  d=0.010  Q_core/d=-0.203821663  w(0)=0.739962169  max(m/d)=0.739962169
+  d=0.005  Q_core/d=-0.201915675  w(0)=0.744914569  max(m/d)=0.744914569
+ALL PYTHON CHECKS PASS

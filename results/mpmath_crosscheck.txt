@@ -1,0 +1,29 @@
+=== SymPy Exact Symbolic Verification (S1-S9) ===
+S1 [PASS] beta=3 profile ODE residuals: 0, 0
+S2 [PASS] beta=3 decoupling V_sum = 2, V_diff = 2 - 3 sech^2(x)
+S3 [PASS] SUSY factorization residuals: 0, 0, 0
+S4 [PASS] beta=3 exact states: E0=0, E1=3/2, E_res=2
+S5 [PASS] Cooperative positivity quadratic form identity residual: 0
+S6 [PASS] Weak-coupling S'' identity residual: 0
+S7 [PASS] Weak-coupling 1/d cancellation in Q_d[H(v,-u)] residual: 0
+S8 [PASS] Angular identity -(S h')' = (4 S theta'^2 + S^2 p^2) h & q_core rewrite residual: 0
+S9 [PASS] Limiting integral I_wc = -1/5 < 0 (exact antiderivative residual 0)
+=== Adversarial Boundary-Hypothesis Scan (S10, MT-425) ===
+B1 [PASS] beta=3 threshold resonance limit = 2 (bounded, non-L^2)
+B2 [PASS] Exchange involution R(Phi_R) = +Phi_R orthogonal to R(Psi_0) = -Psi_0
+B3 [PASS] Uniform bounds verified across boundary parameters d in {1e-6..1/9, 1/6, 2}
+B4 [PASS] Essential spectrum edge min(2, beta - 1) consistent across beta = 3 boundary
+=== 50-Digit mpmath & Numerical BVP Cross-Check ===
+M1 [PASS] 50-digit tanh-sinh quadrature I_wc = -0.2 (|I_wc+1/5|=3.341e-52)
+M2 [PASS] 50-digit beta=3 profile & E1=3/2 residuals < 1e-47
+=== Pure-NumPy FD Profile + Shape-Mode Spectral Check (M3) ===
+  FD beta= 1.05  Q_core/d=-0.21873108 (< 0)
+  FD beta= 1.10  Q_core/d=-0.23558818 (< 0)
+  FD beta= 1.30  E_even=0.29527857  edge-E=4.721428e-03
+  FD beta= 1.50  E_even=0.48202386  edge-E=1.797614e-02
+  FD beta= 2.00  E_even=0.90309707  edge-E=9.690293e-02
+  FD beta= 3.00  E_even=1.49978047  edge-E=5.002195e-01
+  FD beta= 4.00  E_even=1.68219973  edge-E=3.178003e-01
+  FD beta= 6.00  E_even=1.71895301  edge-E=2.810470e-01
+M3 [PASS] Pure-NumPy FD discrete shape-mode check passed across [1.05, 6.0]
+ALL PYTHON CHECKS PASS

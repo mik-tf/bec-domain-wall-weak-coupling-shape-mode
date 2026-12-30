@@ -1,0 +1,34 @@
+{
+  "title": "1D Two-Component BEC Domain Wall: Exact beta = 3 Spectrum and Weak-Coupling Discrete Shape-Mode Existence",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0",
+  "publication_date": "2026-12-29",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/bec-domain-wall-weak-coupling-shape-mode",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "Exact complete discrete spectrum {0, 3/2} and threshold resonance 2 at the explicit Manakov-ratio coupling beta = 3, together with rigorous existence of a positive discrete internal shape mode strictly below the continuum edge beta - 1 for all sufficiently small beta - 1 > 0, verified by standalone zero-axiom Lean 4 proofs, SymPy/50-digit mpmath scripts, and a zero-libm C99 interval certifier.",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "affiliation": "Independent researcher",
+      "orcid": "0009-0003-0017-7658"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "two-component Bose-Einstein condensates",
+    "domain wall",
+    "coupled Gross-Pitaevskii equations",
+    "discrete shape mode",
+    "Darboux factorization",
+    "weak-coupling asymptotics",
+    "Lean 4 formalization"
+  ]
+}

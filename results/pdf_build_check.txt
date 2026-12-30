@@ -1,0 +1,31 @@
+=== paper.md build ===
+Success! PDF created as bec-domain-wall-weak-coupling-shape-mode.pdf (16 pages; Version 1.0 cleanly on page 1)
+Build report: 0 errors, 0 missing characters, 0 overfull lines or pages, 0 undefined references
+=== intro/intro.md build ===
+Success! PDF created as intro.pdf (unchanged 3 pages; verified)
+Build report: 0 errors, 0 missing characters, 0 overfull lines or pages, 0 undefined references
+=== paper-lint ===
+paper-lint paper.md: PASS (exit=0)
+paper-lint intro/intro.md: PASS (exit=0)
+=== bib-check ===
+paper.md:404: [ABCP15] arXiv:1309.1222: ok
+paper.md:404: [ABCP15] doi:10.1007/s00205-014-0789-y: ok
+paper.md:406: [AS17] arXiv:1509.08328: ok
+paper.md:406: [AS17] doi:10.1142/S0219199716500528: ok
+paper.md:408: [CH01] doi:10.1103/PhysRevLett.87.140401: ok
+paper.md:410: [CKS95] doi:10.1016/0370-1573(94)00080-M: ok
+paper.md:412: [CPP18] arXiv:1702.00701: ok
+paper.md:412: [CPP18] doi:10.1137/17M1114892: ok
+paper.md:414: [DMZ11] arXiv:1109.3509: ok
+paper.md:414: [DMZ11] doi:10.1103/PhysRevE.84.046602: ok
+paper.md:416: [MNT90] doi:10.1103/PhysRevA.42.7244: ok
+paper.md:418: [Sou18] arXiv:1611.04470: ok
+intro/intro.md:63: [ABCP15] arXiv:1309.1222: ok
+intro/intro.md:65: [AS17] arXiv:1509.08328: ok
+intro/intro.md:67: [CH01] doi:10.1103/PhysRevLett.87.140401: ok
+intro/intro.md:69: [CKS95] doi:10.1016/0370-1573(94)00080-M: ok
+paper.md:420: [Tes14] skipped: no arXiv ID or DOI (Mathematical Methods in Quantum Mechanics: With Applications to Schrödinger Operators)
+bib-check: checked 16 identifiers across 12 entries, 0 mismatches, 1 skipped
+=== pdf-clean-check ===
+ok   pdf-clean: 1 PDF(s) clean (pdfinfo Title/Author/Subject, no raw LaTeX or unresolved leaks)
+ok   pdf-clean: 1 PDF(s) clean (pdfinfo Title/Author/Subject, no raw LaTeX or unresolved leaks)
