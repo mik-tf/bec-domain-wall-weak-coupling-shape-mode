@@ -2,7 +2,7 @@
 title: "When Quantum Domain Walls Breathe: Internal Shape Modes From Exact Solvability to Weak Coupling"
 description: "An accessible introduction to internal shape modes of domain walls in two-component Bose-Einstein condensates, why the exactly solvable coupling beta = 3 resolves the spectrum in closed form, and how a stretched-coordinate energy argument proves a shape eigenvalue exists right above beta = 1."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-29"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -30,7 +30,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Two-component Bose-Einstein condensates, domain wall, internal shape mode, Darboux factorization, weak-coupling asymptotics, Lean 4.
 
-*Version 1.0, 2026-12-30. Companion introduction. This work is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-29. DOI: [10.5281/zenodo.25798696](https://doi.org/10.5281/zenodo.25798696). Companion introduction. This work is licensed under CC BY 4.0.*
 
 # What the wall looks like in equations {-}
 

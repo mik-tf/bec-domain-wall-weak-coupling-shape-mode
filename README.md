@@ -2,7 +2,9 @@
 
 **Author:** Michaël Perreault (ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658)), Independent researcher
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-29.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25798696.svg)](https://doi.org/10.5281/zenodo.25798696)
 
 **Licenses:** Manuscript and figures under CC BY 4.0 (`LICENSE-paper.md`); Lean 4 formalization and C99/Python verification scripts under MIT (`LICENSE`).
 

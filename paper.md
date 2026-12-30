@@ -2,7 +2,7 @@
 title: "1D Two-Component BEC Domain Wall: Exact beta = 3 Spectrum and Weak-Coupling Discrete Shape-Mode Existence"
 description: "Complete discrete spectrum {0, 3/2} and threshold resonance 2 of the two-component BEC domain wall Hessian at beta = 3 via Darboux factorization, together with a rigorous proof that a positive discrete internal shape mode exists strictly below the continuum edge beta - 1 for all sufficiently small beta - 1 > 0."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-29"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35Q55, 35P05, 34L40, 81Q60.
 
-*Version 1.0, 2026-12-30. Preprint. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-29. DOI: [10.5281/zenodo.25798696](https://doi.org/10.5281/zenodo.25798696). Preprint. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -389,7 +389,7 @@ We have determined the complete discrete spectrum $\{0, \frac{3}{2}\}$ and edge 
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/bec-domain-wall-weak-coupling-shape-mode; the archived DOI is added in version 1.0.1. Running verify.sh executes non-destructive verification of the SymPy symbolic suite, parameter scan, 50-digit mpmath and FD/BVP cross-checks, zero-libm C99 compilation and parity/sabotage checks, and SHA-256 verification against results/SHA256SUMS. Inside directory lean, running lake build, lake env leanchecker BecDomainWall, and lake env lean AxiomsCheck.lean replays the Lean 4.36.0 proof modules with zero sorry in BecDomainWall and only standard axioms.
+The code and data are archived at https://github.com/mik-tf/bec-domain-wall-weak-coupling-shape-mode (DOI: 10.5281/zenodo.25798696). Running verify.sh executes non-destructive verification of the SymPy symbolic suite, parameter scan, 50-digit mpmath and FD/BVP cross-checks, zero-libm C99 compilation and parity/sabotage checks, and SHA-256 verification against results/SHA256SUMS. Inside directory lean, running lake build, lake env leanchecker BecDomainWall, and lake env lean AxiomsCheck.lean replays the Lean 4.36.0 proof modules with zero sorry in BecDomainWall and only standard axioms.
 
 # Acknowledgements {#sec.ack .unnumbered}
 
